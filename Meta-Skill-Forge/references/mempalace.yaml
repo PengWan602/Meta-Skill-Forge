@@ -1,0 +1,10 @@
+wing: references
+rooms:
+- name: embedded_learn
+  description: Files from Embedded_learn/
+  keywords:
+  - embedded_learn
+  - embedded_learn
+- name: general
+  description: Files that don't fit other rooms
+  keywords: []

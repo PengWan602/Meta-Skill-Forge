@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "blink",
+			"path": "C:/Users/Administrator/esp/blink"
+		},
+		{
+			"name": "嵌入式学习笔记",
+			"path": "../嵌入式学习笔记"
+		},
+		{
+			"name": "Meta-Skill-Forge",
+			"path": "."
+		},
+		{
+			"name": "markitdown-main",
+			"path": "../markitdown-main"
+		},
+		{
+			"name": "ai-hedge-fund-main",
+			"path": "../ai-hedge-fund-main"
+		},
+		{
+			"name": "deep-unfolding-RIS (2)",
+			"path": "../../Matlab/deep-unfolding-RIS (2)"
+		}
+	],
+	"settings": {}
+}
